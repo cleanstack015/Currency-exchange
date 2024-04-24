@@ -52,6 +52,7 @@
         "bootstrap": "^5.3.3",
         "core-js": "^2.6.9",
         "currency-symbol-map": "^4.0.4",
+        "inquirer-autocomplete-prompt": "^3.0.1",
         "rxjs": "^6.5.4",
         "rxjs-tslint": "^0.1.8",
         "tslib": "^2.0.0",
